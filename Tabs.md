@@ -12,4 +12,4 @@ Shows current screenshots.
 ### News
 Shows news about the app.
 ### Discord
-Opens the invite if you click on _hier klickst!_
+Opens the invite if you click on the blue text.
