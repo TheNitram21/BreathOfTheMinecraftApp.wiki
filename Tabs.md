@@ -3,6 +3,7 @@
 * Screenshots
 * News
 * Discord
+* YouTube
 
 # Description
 ### Credits
@@ -13,3 +14,5 @@ Shows current screenshots.
 Shows news about the app.
 ### Discord
 Opens the invite if you click on the blue text.
+### YouTube
+Opens the YouTube channel if you click on the blue text.
